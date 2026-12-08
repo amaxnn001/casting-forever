@@ -1,0 +1,24 @@
+{
+  "name": "casting-forever",
+  "version": "1.0.0",
+  "description": "Casting Forever - Luxury 3D Hand & Foot Casting, Maternity, Newborn & Family Photography Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "vite build",
+    "dev:client": "vite"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^6.0.11"
+  }
+}
